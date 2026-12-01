@@ -867,12 +867,15 @@ body.ws2.ws-dark .ship-success-mark{background:#f4f4f2;color:#17191d}
 
 /* Landing page standard components (2026-11-30) */
 .ap-facts h2{color:#fff;margin-top:0}
-.more-row{margin-top:18px}
+.more-row{margin-top:18px;text-align:center}
 .xgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .xcard{display:block;padding:20px;border:1px solid var(--line);border-radius:18px;color:inherit;text-decoration:none;background:var(--card)}
 .xcard b{display:block;margin-bottom:4px}
 
 /* Landing hero, centred (2026-11-30) */
 .hero-grid.hero-center{grid-template-columns:1fr;max-width:900px;margin:0 auto;text-align:center}
-.hero-center .lede{margin-left:auto;margin-right:auto}
+.hero-grid.hero-center p.lede{margin-left:auto;margin-right:auto}
+.hero-center .kicker{justify-content:center}
 .hero-center .hero-ctas{justify-content:center}
+.hero-center .hero-proof{justify-content:center}
+.hero-center .proof-item{text-align:center}
