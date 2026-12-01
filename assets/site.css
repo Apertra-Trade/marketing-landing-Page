@@ -98,6 +98,9 @@ input[type="range"]{width:100%;accent-color:var(--green);min-height:32px}
 /* ---------- sections ---------- */
 section{padding:72px 0}
 .sec-head{max-width:720px;margin-bottom:36px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.mid{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.mid p{text-align:left}
 .sec-head h2{font-size:clamp(30px,3.6vw,42px);margin:0 0 12px}
 .sec-head p{color:var(--ink2);font-size:17px;margin:0}
 .alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
