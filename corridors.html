@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=35">
+<link rel="stylesheet" href="assets/site.css?v=39">
 </head>
 <body class="marketing">
 <header class="topbar">
@@ -25,58 +25,57 @@
 </header>
 <div id="view-landing" class="active">
 <main>
-<section class="dark-sec" id="corridors">
+<section id="corridors">
     <div class="wrap">
       <div class="sec-head mid">
         <h2>Seven launch corridors, open for trade.</h2>
         <p>If you export from Canada, or from Illinois, Michigan, Texas, Ohio, New York or Washington, the six US states that buy the most from Canada, you can ship on all seven launch corridors today: to buyers across Canada, the United States, the United Kingdom, the Netherlands and Australia. Every corridor works the same way. Your goods are classified, the true landed cost is priced before you quote, your documents are generated, freight is booked and tracked door to door, and your payment sits protected in escrow until customs clears. Buying or importing instead? Join free from every US state and every launch country. And this is only the start: new corridors keep opening on the same rails, with New Zealand next.</p>
       </div>
-      <figure style="margin:26px 0 30px;border-radius:18px;overflow:hidden">
-        <img src="assets/ship-port-aerial.jpg" alt="Aerial view of gantry cranes unloading a container ship at the Port of Rotterdam" style="width:100%;height:320px;object-fit:cover;display:block">
-        <figcaption style="background:#17181d;color:#cfd2d8;font-size:13.5px;padding:12px 16px"><b style="color:#fff">Rotterdam, gateway to Europe.</b> Shipments from Canada arrive pre-cleared under CETA, so your goods clear in hours, not days.</figcaption>
+      <figure class="ap-banner">
+        <img src="assets/ship-port-aerial.jpg" alt="Aerial view of gantry cranes unloading a container ship at the Port of Rotterdam">
+        <figcaption><b>Rotterdam, gateway to Europe.</b> Shipments from Canada arrive pre-cleared under CETA, so your goods clear in hours, not days.</figcaption>
       </figure>
-      <div class="mesh-grid" aria-label="Apertra launch corridors">
-        <div class="mesh-card">
-          <h3><span>NOW SHIPPING</span>From Canada</h3>
-          <p>From anywhere in Canada, reach buyers in five markets, including inside Canada itself. Your lanes run on Canada's own trade agreements, so qualifying goods enter duty free, and every shipment is priced, documented and protected the same way.</p>
-          <div class="mesh-dest"><b>→ Canada</b><span>Domestic · No border crossing</span></div>
-          <div class="mesh-dest"><b>→ United States</b><span>CUSMA · 0% duty on qualifying goods</span></div>
-          <div class="mesh-dest"><b>→ United Kingdom</b><span>Canada-UK TCA · 0% on most lines</span></div>
-          <div class="mesh-dest"><b>→ Netherlands</b><span>CETA · 0% duty, gateway to the whole EU</span></div>
-          <div class="mesh-dest"><b>→ Australia</b><span>CPTPP · 0% duty, biosecurity handled</span></div>
-        </div>
-        <div class="mesh-card">
-          <h3><span>NOW SHIPPING · SIX STATES</span>From the United States</h3>
-          <p>Exporters in Illinois, Michigan, Texas, Ohio, New York and Washington ship to Canada and across the US today. Canada is the United States' closest trading partner, and qualifying goods cross the border duty free.</p>
-          <div class="mesh-dest"><b>→ Canada</b><span>CUSMA · 0% duty on qualifying goods</span></div>
-          <div class="mesh-dest"><b>→ United States</b><span>Domestic · No border crossing</span></div>
-          <div class="mesh-dest"><b>→ UK, Netherlands, Australia</b><span>Coming soon · On the same rails</span></div>
-        </div>
-        <div class="mesh-card">
-          <h3><span>BUYERS + IMPORTERS</span>From every US state</h3>
+
+      <h3 class="origin-head">From Canada</h3>
+      <p class="origin-sub">From anywhere in Canada, reach buyers in five markets, including inside Canada itself. Your lanes run on Canada's own trade agreements, so qualifying goods enter duty free, and every shipment is priced, documented and protected the same way.</p>
+      <div class="xrows">
+        <div class="xrow"><div class="xrow-main"><h3>Canada → Canada</h3><p>Cross-country Canadian trade on the same record: no border, same tracking, same invoicing.</p></div><span class="xrow-tag">Domestic · No border crossing</span></div>
+        <div class="xrow"><div class="xrow-main"><h3>Canada → United States</h3><p>The busiest trade lane on earth, and the first corridor Apertra opened.</p></div><span class="xrow-tag">CUSMA · 0% duty on qualifying goods · 2 to 4 days by road</span></div>
+        <div class="xrow"><div class="xrow-main"><h3>Canada → United Kingdom</h3><p>Specialty food, drink and consumer goods into UK buyers, duty free on most lines.</p></div><span class="xrow-tag">Canada-UK TCA · 0% on most lines · 2 to 3 days by air</span></div>
+        <div class="xrow"><div class="xrow-main"><h3>Canada → Netherlands</h3><p>Land at Rotterdam, cleared the day the vessel berths, and you are selling into the whole EU.</p></div><span class="xrow-tag">CETA · 0% duty · 10 to 12 days by ocean</span></div>
+        <div class="xrow"><div class="xrow-main"><h3>Canada → Australia</h3><p>Food and consumer goods, with biosecurity requirements priced into the landed cost from the start.</p></div><span class="xrow-tag">CPTPP · 0% duty · 14 to 21 days by ocean</span></div>
+      </div>
+
+      <h3 class="origin-head">From the United States</h3>
+      <p class="origin-sub">Exporters in Illinois, Michigan, Texas, Ohio, New York and Washington ship to Canada and across the US today. Canada is the United States' closest trading partner, and qualifying goods cross the border duty free.</p>
+      <div class="xrows">
+        <div class="xrow"><div class="xrow-main"><h3>United States → Canada</h3><p>The same CUSMA lane, run in the other direction.</p></div><span class="xrow-tag">CUSMA · 0% duty on qualifying goods · 2 to 4 days by road</span></div>
+        <div class="xrow"><div class="xrow-main"><h3>United States → United States</h3><p>US domestic freight on the same record as your cross-border trade.</p></div><span class="xrow-tag">Domestic · No border crossing</span></div>
+        <div class="xrow"><div class="xrow-main"><h3>United States → UK, Netherlands, Australia</h3><p>International lanes from US origins open on the same rails as the network grows.</p></div><span class="xrow-tag">Coming soon · On the same rails</span></div>
+      </div>
+
+      <div class="role-grid hair" style="margin-top:54px">
+        <div class="role-card">
+          <div class="role-eyebrow" style="color:var(--amber)"><i style="background:var(--amber)"></i>Buyers + importers</div>
+          <h3>From every US state, today</h3>
           <p>Not in a launch state? You are not locked out. Join free today as a buyer or importer from any US state: request goods from exporters in Canada and the launch states, fund them in escrow, and track them to your door. When exporting opens in your state, it switches on inside the account you already have.</p>
-          <div class="mesh-dest"><b>→ From Canada</b><span>Live today · Requests + escrow</span></div>
-          <div class="mesh-dest"><b>→ From US launch states</b><span>Live today · Requests + escrow</span></div>
         </div>
-        <div class="mesh-card">
-          <h3><span>COMING SOON</span>Canada to New Zealand</h3>
+        <div class="role-card">
+          <div class="role-eyebrow" style="color:var(--green)"><i style="background:var(--green)"></i>Coming soon</div>
+          <h3>Canada to New Zealand</h3>
           <p>New Zealand is next. It shares Australia's trade agreement family and the same straightforward rules, with biosecurity requirements priced into your landed cost from the start, so there are no surprises on arrival.</p>
-          <div class="mesh-dest"><b>→ New Zealand</b><span>CPTPP · Opening soon</span></div>
         </div>
-        <div class="mesh-card">
-          <h3><span>THE ROAD AHEAD</span>Where this goes</h3>
-          <p>This is where Apertra is going: Canada, the US, Europe, Australia and New Zealand trading in every direction, twenty corridors on the same rails. Europe, Australia and New Zealand as shipping origins, and US exporters shipping worldwide, open corridor by corridor, and every one of them works exactly the way the first seven do.</p>
-          <div class="mesh-dest"><b>→ Europe as origin</b><span>On the roadmap</span></div>
-          <div class="mesh-dest"><b>→ Australia / NZ as origins</b><span>On the roadmap</span></div>
-        </div>
-        <div class="mesh-card summary">
-          <b class="big">7</b>
-          <h3>Launch corridors, one set of rails</h3>
-          <p>However far your goods travel, the way you ship never changes: classify once, see the true landed cost before you quote, documents done for you, freight booked and tracked, and payment protected in escrow until customs clears.</p>
-          <p style="margin-top:10px"><b style="color:#ffffff">Live:</b> Canada → Canada · Canada → US · Canada → UK · Canada → Netherlands · Canada → Australia · US → Canada · US → US.</p>
+        <div class="role-card">
+          <div class="role-eyebrow" style="color:var(--blue)"><i style="background:var(--blue)"></i>The road ahead</div>
+          <h3>Every direction, eventually</h3>
+          <p>Canada, the US, Europe, Australia and New Zealand trading in every direction, twenty corridors on the same rails. Europe, Australia and New Zealand as shipping origins open corridor by corridor, and every one works exactly the way the first seven do.</p>
         </div>
       </div>
-      <p style="color:#b0b0b0;font-size:13.5px;margin:18px 0 0;max-width:66em">In a state that is not live for exporting yet? You can still join today as a buyer or importer, free, and exporting switches on in your existing account the moment your state opens. Minnesota and Pennsylvania are next.</p>
+
+      <div class="stmt" style="margin-top:56px">
+        <p class="stmt-big">However far your goods travel, the way you ship never changes: classify once, see the true landed cost, documents done for you, freight tracked, payment protected until customs clears.</p>
+        <p class="ap-src" style="text-align:center">Live today: Canada → Canada · Canada → US · Canada → UK · Canada → Netherlands · Canada → Australia · US → Canada · US → US. In a state that is not live for exporting yet? Join free as a buyer or importer, and exporting switches on in your existing account when your state opens. Minnesota and Pennsylvania are next.</p>
+      </div>
     </div>
   </section>
 
