@@ -937,3 +937,63 @@ body.ws2.ws-dark .ship-success-mark{background:#f4f4f2;color:#17191d}
 .xrow p{font-size:14.5px;color:var(--ink2);margin:0;max-width:52em}
 .xrow-tag{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);text-align:right;white-space:nowrap}
 @media(max-width:720px){.srow,.xrow{flex-direction:column;gap:8px}.xrow-tag{text-align:left;white-space:normal}}
+
+/* ============ v3: the trade-document design (landing page only, 2026-12-04) ============ */
+body.marketing.v3{background:#f6f4ef}
+.v3 .wrap{max-width:1240px}
+.v3 .topbar{background:#f6f4ef;border-bottom:1.5px solid #17181c}
+.v3 .dlabel{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#17181c;text-align:center;margin:0 0 14px}
+.v3 .dlabel::before,.v3 .dlabel::after{content:"";display:inline-block;width:34px;height:1.5px;background:#17181c;vertical-align:middle;margin:0 12px}
+.v3 section{border-top:1.5px solid #17181c}
+.v3 .calc-band{border-top:0}
+.v3 h2{letter-spacing:-.02em}
+/* hero: black document cover */
+.v3 .hero{background:#101114;color:#f4f2ec;padding:64px 0 60px;margin-top:0}
+.v3 .hero h1{color:#fff}
+.v3 .hero h1 em{color:var(--amber)}
+.v3 .hero p.lede{color:#c7c5bd}
+.v3 .hero .kicker{color:var(--amber)}
+.v3 .hero .btn-primary{background:#f4f2ec;color:#101114;border-color:#f4f2ec}
+.v3 .hero .hero-proof{border-top:1px dashed #4a4c52}
+.v3 .proof-item{border-right:1px dashed #4a4c52}
+.v3 .proof-item b{color:#fff}
+.v3 .proof-item span{color:#a9a79f}
+.v3 .hero-photo{border:1.5px solid #000;border-radius:10px;box-shadow:8px 8px 0 rgba(0,0,0,.35)}
+/* cards and photos: ink borders, small radius, offset shadows */
+.v3 .calc,.v3 .svc-panel,.v3 .ap-banner,.v3 .ap-chapter img,.v3 .ap-mode,.v3 .ap-ind,.v3 .xcard{border:1.5px solid #17181c;border-radius:10px}
+.v3 .calc{box-shadow:7px 7px 0 #17181c}
+.v3 .svc-panel{box-shadow:7px 7px 0 #17181c}
+.v3 .ap-banner{box-shadow:7px 7px 0 #17181c}
+.v3 .xcard{box-shadow:0 0 0 #17181c;transition:box-shadow .15s,transform .15s;background:#fff}
+.v3 .xcard:hover{box-shadow:5px 5px 0 #17181c;transform:translate(-2px,-2px)}
+.v3 .ap-mode,.v3 .ap-ind{background:#fff}
+/* services as a manifest */
+.v3 .svc-item{border-top:1.5px dashed #17181c;padding-left:52px;position:relative}
+.v3 .svc-item:last-child{border-bottom:1.5px dashed #17181c}
+.v3 .svc-list{counter-reset:svc}
+.v3 .svc-item::before{counter-increment:svc;content:counter(svc,decimal-leading-zero);position:absolute;left:4px;top:20px;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:#a3a099}
+.v3 .svc-item.active::before{color:var(--amber)}
+/* chapters: big numerals */
+.v3 .ap-ch-num{font-family:"Sohne","Inter Tight","Inter",sans-serif;font-size:15px;font-weight:600;letter-spacing:.02em;color:#17181c;border-bottom:2px solid var(--amber);padding-bottom:6px;display:inline-block}
+.v3 .ap-chapter h3{font-size:30px}
+/* steps as stamped cards */
+.v3 .step{border:1.5px solid #17181c;border-radius:10px;background:#fff;box-shadow:5px 5px 0 #17181c}
+.v3 .step .n{font-size:13px;color:#17181c;background:#f3e2c7;border:1px solid #17181c;border-radius:999px;padding:2px 10px}
+/* statement becomes a black ledger */
+.v3 .stmt{background:#101114;color:#f4f2ec;border-radius:10px;border:1.5px solid #000;padding:46px 42px;box-shadow:7px 7px 0 #17181c}
+.v3 .stmt-big{color:#fff}
+.v3 .stmt-grid{border-top:1px dashed #4a4c52}
+.v3 .stmt-grid b{color:#fff}
+.v3 .stmt-grid span{color:#b9b7b0}
+.v3 .stmt .ap-src{color:#8f8d86}
+.v3 .stmt .ap-src a{color:#f4f2ec}
+/* lanes and spots: firm ink rules */
+.v3 .lanes{border-top:1.5px solid #17181c}
+.v3 .lane{border-bottom:1.5px solid #17181c}
+.v3 .spot-rows,.v3 .ap-spot-grid{border-top:1.5px solid #17181c}
+.v3 .srow{border-bottom:1.5px solid #17181c}
+.v3 .ap-spot{border:1.5px solid #17181c;border-radius:10px;background:#fff;box-shadow:5px 5px 0 #17181c}
+.v3 footer{background:#101114;color:#c7c5bd;margin-top:0}
+.v3 footer a{color:#f4f2ec}
+.v3 .foot b{color:#fff!important}
+@media(max-width:720px){.v3 .stmt{padding:32px 22px}}
